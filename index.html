@@ -1,1 +1,201 @@
-<!DOCTYPE html> <html lang="ar" dir="rtl"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <meta name="theme-color" content="#090910"> <title>Abdullahbuzz</title> <style> @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap'); *{box-sizing:border-box;margin:0;padding:0} html{scroll-behavior:smooth} body{ font-family:Cairo,sans-serif; background:#090910; color:#f6f3ff; } a{text-decoration:none;color:inherit} .container{width:90%;max-width:900px;margin:auto} header{ position:fixed;top:0;width:100%; background:#090910ee; border-bottom:1px solid #ffffff15; z-index:10; } nav{ height:70px;display:flex; align-items:center;justify-content:space-between; } .logo{font-size:23px;font-weight:900;direction:ltr} .logo span{color:#9655ff} nav div:last-child{display:flex;gap:20px;font-size:13px} nav a:hover{color:#a879ff} .hero{ min-height:90vh;display:flex; align-items:center;justify-content:center; text-align:center;padding:100px 15px 40px; background:radial-gradient(ellipse,#7136db35,transparent 65%); } .hero h1{ font-size:clamp(40px,9vw,75px); font-weight:900;direction:ltr; } .hero h1 span{ background:linear-gradient(90deg,#c7a3ff,#773cff); -webkit-background-clip:text;color:transparent; } .btn{ display:inline-block;margin-top:25px; padding:12px 28px;border-radius:11px; background:linear-gradient(135deg,#a56bff,#7136db); font-size:14px;font-weight:700; transition:.3s; } .btn:hover,.download:hover{transform:translateY(-4px)} section{padding:75px 0} .heading{text-align:center;margin-bottom:40px} .heading small{color:#9655ff;letter-spacing:2px} .heading h2{font-size:30px;margin-top:8px} .projects{ display:flex;justify-content:center; } .project{ width:100%;max-width:400px; background:#11111d; border:1px solid #ffffff15; border-radius:18px;overflow:hidden; transition:.3s; } .project:hover{ transform:translateY(-7px); border-color:#9655ff; } .cover{ height:180px;display:flex; align-items:center;justify-content:center; background:radial-gradient(circle,#7136db66,transparent 70%),#171327; } .cover svg{width:65px;height:65px;stroke:#c7a4ff;fill:none;stroke-width:1.5} .content{padding:23px} .content h3{text-align:center;font-size:21px} .download{ display:block;text-align:center; padding:12px;margin-top:20px; background:#9655ff20; border:1px solid #9655ff66; border-radius:10px; color:#c6a5ff;font-weight:700; font-size:14px;transition:.3s; } .contact{ text-align:center; background:#14111f; border:1px solid #ffffff15; border-radius:20px;padding:40px 15px; } .socials{ display:flex;justify-content:center; gap:15px;flex-wrap:wrap;margin-top:25px; } .social{ padding:13px 30px; border:1px solid #ffffff20; border-radius:10px; transition:.3s; } .social:hover{ background:#9655ff22; border-color:#9655ff; } footer{ text-align:center;padding:25px; border-top:1px solid #ffffff15; color:#9995aa;font-size:12px; } footer span{color:#9655ff} @media(max-width:500px){ nav div:last-child{gap:12px;font-size:11px} .logo{font-size:19px} } </style> </head> <body> <header> <div class="container"> <nav> <div class="logo">Abdullah<span>buzz.</span></div> <div> <a href="#home">الرئيسية</a> <a href="#apps">تطبيقاتي</a> <a href="#contact">تواصل</a> </div> </nav> </div> </header> <main> <div class="hero" id="home"> <div> <h1>ABDULLAH<span>BUZZ</span></h1> <a href="#apps" class="btn">استكشف التطبيقات</a> </div> </div> <section id="apps"> <div class="container"> <div class="heading"> <small>MY APPLICATIONS</small> <h2>تطبيقاتي</h2> </div> <div class="projects"> <div class="project"> <div class="cover"> <svg viewBox="0 0 24 24"> <rect x="5" y="2" width="14" height="20" rx="3"/> <path d="M10 5h4M11 18h2M9 10h6M9 13h6"/> </svg> </div> <div class="content"> <h3>Study Plus 3.0</h3> <a class="download" href="https://www.mediafire.com/file/22w3ddrck9n3mtr/Study_Plus_3.0.apk/file" target="_blank" rel="noopener noreferrer"> تحميل Study Plus </a> </div> </div> </div> </div> </section> <section id="contact"> <div class="container"> <div class="contact"> <h2>تواصل معي</h2> <div class="socials"> <a class="social" href="https://www.facebook.com/profile.php?id=100089312605623" target="_blank" rel="noopener noreferrer">Facebook</a> <a class="social" href="https://www.instagram.com/3bdullah_buz2?fqnt=MTloeDY5eGplNmVnYw==" target="_blank" rel="noopener noreferrer">Instagram</a> </div> </div> </div> </section> </main> <footer>© 2026 <span>Abdullahbuzz</span></footer> </body> </html> 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090910">
+<title>Abdullahbuzz</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+font-family:Cairo,sans-serif;
+background:#090910;
+color:#f6f3ff;
+}
+a{text-decoration:none;color:inherit}
+.container{width:90%;max-width:900px;margin:auto}
+
+header{
+position:fixed;top:0;width:100%;
+background:#090910ee;
+border-bottom:1px solid #ffffff15;
+z-index:10;
+}
+nav{
+height:70px;display:flex;
+align-items:center;justify-content:space-between;
+}
+.logo{font-size:23px;font-weight:900;direction:ltr}
+.logo span{color:#9655ff}
+nav div:last-child{display:flex;gap:20px;font-size:13px}
+nav a:hover{color:#a879ff}
+
+.hero{
+min-height:90vh;display:flex;
+align-items:center;justify-content:center;
+text-align:center;padding:100px 15px 40px;
+background:radial-gradient(ellipse,#7136db35,transparent 65%);
+}
+.hero h1{
+font-size:clamp(40px,9vw,75px);
+font-weight:900;direction:ltr;
+}
+.hero h1 span{
+background:linear-gradient(90deg,#c7a3ff,#773cff);
+-webkit-background-clip:text;color:transparent;
+}
+.btn{
+display:inline-block;margin-top:25px;
+padding:12px 28px;border-radius:11px;
+background:linear-gradient(135deg,#a56bff,#7136db);
+font-size:14px;font-weight:700;
+transition:.3s;
+}
+.btn:hover,.download:hover{transform:translateY(-4px)}
+
+section{padding:75px 0}
+.heading{text-align:center;margin-bottom:40px}
+.heading small{color:#9655ff;letter-spacing:2px}
+.heading h2{font-size:30px;margin-top:8px}
+
+.projects{
+display:flex;justify-content:center;
+}
+.project{
+width:100%;max-width:400px;
+background:#11111d;
+border:1px solid #ffffff15;
+border-radius:18px;overflow:hidden;
+transition:.3s;
+}
+.project:hover{
+transform:translateY(-7px);
+border-color:#9655ff;
+}
+.cover{
+height:180px;display:flex;
+align-items:center;justify-content:center;
+background:radial-gradient(circle,#7136db66,transparent 70%),#171327;
+}
+.cover svg{width:65px;height:65px;stroke:#c7a4ff;fill:none;stroke-width:1.5}
+.content{padding:23px}
+.content h3{text-align:center;font-size:21px}
+.download{
+display:block;text-align:center;
+padding:12px;margin-top:20px;
+background:#9655ff20;
+border:1px solid #9655ff66;
+border-radius:10px;
+color:#c6a5ff;font-weight:700;
+font-size:14px;transition:.3s;
+}
+
+.contact{
+text-align:center;
+background:#14111f;
+border:1px solid #ffffff15;
+border-radius:20px;padding:40px 15px;
+}
+.socials{
+display:flex;justify-content:center;
+gap:15px;flex-wrap:wrap;margin-top:25px;
+}
+.social{
+padding:13px 30px;
+border:1px solid #ffffff20;
+border-radius:10px;
+transition:.3s;
+}
+.social:hover{
+background:#9655ff22;
+border-color:#9655ff;
+}
+
+footer{
+text-align:center;padding:25px;
+border-top:1px solid #ffffff15;
+color:#9995aa;font-size:12px;
+}
+footer span{color:#9655ff}
+
+@media(max-width:500px){
+nav div:last-child{gap:12px;font-size:11px}
+.logo{font-size:19px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+<nav>
+<div class="logo">Abdullah<span>buzz.</span></div>
+<div>
+<a href="#home">الرئيسية</a>
+<a href="#apps">تطبيقاتي</a>
+<a href="#contact">تواصل</a>
+</div>
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="hero" id="home">
+<div>
+<h1>ABDULLAH<span>BUZZ</span></h1>
+<a href="#apps" class="btn">استكشف التطبيقات</a>
+</div>
+</div>
+
+<section id="apps">
+<div class="container">
+<div class="heading">
+<small>MY APPLICATIONS</small>
+<h2>تطبيقاتي</h2>
+</div>
+
+<div class="projects">
+<div class="project">
+<div class="cover">
+<svg viewBox="0 0 24 24">
+<rect x="5" y="2" width="14" height="20" rx="3"/>
+<path d="M10 5h4M11 18h2M9 10h6M9 13h6"/>
+</svg>
+</div>
+<div class="content">
+<h3>Study Plus 3.0</h3>
+<a class="download"
+href="https://www.mediafire.com/file/22w3ddrck9n3mtr/Study_Plus_3.0.apk/file"
+target="_blank" rel="noopener noreferrer">
+تحميل Study Plus
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container">
+<div class="contact">
+<h2>تواصل معي</h2>
+<div class="socials">
+<a class="social" href="https://www.facebook.com/profile.php?id=100089312605623" target="_blank" rel="noopener noreferrer">Facebook</a>
+<a class="social" href="https://www.instagram.com/3bdullah_buz2?fqnt=MTloeDY5eGplNmVnYw==" target="_blank" rel="noopener noreferrer">Instagram</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>© 2026 <span>Abdullahbuzz</span></footer>
+
+</body>
+</html>
