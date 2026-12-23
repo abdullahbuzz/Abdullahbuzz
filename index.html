@@ -5,352 +5,217 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#090910">
-<meta name="description" content="Abdullahbuzz - مطور ألعاب وتطبيقات">
+<meta name="description" content="Abdullahbuzz - مطور تطبيقات ومشاريع رقمية">
 <title>Abdullahbuzz | Official Website</title>
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
 
-:root {
-  --bg:#090910;
-  --card:#11111d;
-  --purple:#9655ff;
-  --purple2:#7136db;
-  --text:#f6f3ff;
-  --muted:#9995aa;
-  --border:rgba(255,255,255,.08);
+:root{
+--bg:#090910;
+--card:#11111d;
+--purple:#9655ff;
+--text:#f6f3ff;
+--muted:#9995aa;
+--border:rgba(255,255,255,.08);
 }
 
 *{margin:0;padding:0;box-sizing:border-box}
-
 html{scroll-behavior:smooth}
-
 body{
-  font-family:'Cairo',sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  overflow-x:hidden;
+font-family:'Cairo',sans-serif;
+background:var(--bg);
+color:var(--text);
+overflow-x:hidden;
 }
-
 a{text-decoration:none;color:inherit}
-
-.container{
-  width:90%;
-  max-width:1150px;
-  margin:auto;
-}
+.container{width:90%;max-width:1150px;margin:auto}
 
 header{
-  position:fixed;
-  top:0;
-  width:100%;
-  z-index:100;
-  background:rgba(9,9,16,.83);
-  backdrop-filter:blur(18px);
-  border-bottom:1px solid var(--border);
+position:fixed;top:0;width:100%;z-index:100;
+background:rgba(9,9,16,.88);
+backdrop-filter:blur(18px);
+border-bottom:1px solid var(--border);
 }
-
 nav{
-  height:75px;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
+height:75px;display:flex;
+justify-content:space-between;align-items:center;
 }
-
 .logo{
-  font-size:25px;
-  font-weight:900;
-  direction:ltr;
+font-size:25px;font-weight:900;direction:ltr;
 }
-
 .logo span{color:var(--purple)}
-
 .nav-links{
-  display:flex;
-  gap:30px;
-  font-size:13px;
-  color:#c6c1d2;
+display:flex;gap:25px;
+font-size:13px;color:#c6c1d2;
 }
-
+.nav-links a{transition:.3s}
 .nav-links a:hover{color:var(--purple)}
 
 .hero{
-  min-height:100vh;
-  display:flex;
-  align-items:center;
-  text-align:center;
-  justify-content:center;
-  position:relative;
-  padding:120px 0 80px;
-  background:
-  radial-gradient(ellipse at 50% 30%,rgba(123,62,220,.19),transparent 55%);
+min-height:100vh;
+display:flex;align-items:center;
+justify-content:center;text-align:center;
+padding:120px 0 80px;
+background:radial-gradient(ellipse at 50% 30%,rgba(123,62,220,.2),transparent 55%);
 }
-
 .hero-content{max-width:800px}
-
 .tag{
-  display:inline-block;
-  padding:8px 18px;
-  border:1px solid rgba(150,85,255,.3);
-  border-radius:30px;
-  color:#c5a4ff;
-  background:rgba(150,85,255,.08);
-  font-size:12px;
-  margin-bottom:27px;
+display:inline-block;padding:8px 18px;
+border:1px solid #9655ff55;
+border-radius:30px;color:#c5a4ff;
+background:#9655ff12;font-size:12px;
+margin-bottom:27px;
 }
-
 .hero h1{
-  font-size:clamp(42px,8vw,85px);
-  font-weight:900;
-  line-height:1.25;
-  direction:ltr;
+font-size:clamp(42px,8vw,85px);
+font-weight:900;line-height:1.25;direction:ltr;
 }
-
 .hero h1 span{
-  background:linear-gradient(90deg,#b68aff,#773cff);
-  -webkit-background-clip:text;
-  color:transparent;
+background:linear-gradient(90deg,#b68aff,#773cff);
+-webkit-background-clip:text;color:transparent;
 }
-
 .hero p{
-  color:var(--muted);
-  font-size:16px;
-  line-height:2.2;
-  max-width:600px;
-  margin:22px auto 30px;
+color:var(--muted);font-size:16px;
+line-height:2.2;max-width:600px;
+margin:22px auto 30px;
 }
 
 .btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:13px 27px;
-  border-radius:12px;
-  font-family:inherit;
-  font-size:13px;
-  font-weight:700;
-  transition:.3s;
-  margin:5px;
+display:inline-flex;align-items:center;
+justify-content:center;padding:13px 27px;
+border-radius:12px;font-size:13px;
+font-family:inherit;font-weight:700;
+transition:.3s;margin:5px;
 }
-
 .btn-primary{
-  background:linear-gradient(135deg,#a56bff,#7136db);
-  color:white;
-  box-shadow:0 8px 30px rgba(126,62,225,.22);
+background:linear-gradient(135deg,#a56bff,#7136db);
+color:white;box-shadow:0 8px 30px #7e3ee033;
 }
-
 .btn-outline{
-  border:1px solid var(--border);
-  background:#ffffff08;
+border:1px solid var(--border);
+background:#ffffff08;
 }
+.btn:hover{transform:translateY(-4px)}
 
-.btn:hover{
-  transform:translateY(-4px);
-  box-shadow:0 10px 30px #8d4aff30;
-}
-
-.section{
-  padding:100px 0;
-}
-
-.section-title{
-  text-align:center;
-  margin-bottom:50px;
-}
-
-.section-title small{
-  color:var(--purple);
-  font-weight:700;
-  font-size:12px;
-}
-
-.section-title h2{
-  font-size:32px;
-  margin-top:8px;
-  font-weight:900;
-}
-
-.section-title p{
-  color:var(--muted);
-  font-size:13px;
-  margin-top:8px;
-}
+.section{padding:100px 0}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title small{color:var(--purple);font-weight:700;font-size:12px}
+.section-title h2{font-size:32px;margin-top:8px;font-weight:900}
+.section-title p{color:var(--muted);font-size:13px;margin-top:8px}
 
 .about-box{
-  background:linear-gradient(135deg,#151522,#101019);
-  border:1px solid var(--border);
-  border-radius:24px;
-  padding:40px;
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:35px;
-  align-items:center;
+background:linear-gradient(135deg,#151522,#101019);
+border:1px solid var(--border);
+border-radius:24px;padding:40px;
+display:grid;grid-template-columns:1fr 1fr;
+gap:35px;align-items:center;
 }
-
-.about-box h3{
-  font-size:24px;
-  margin-bottom:15px;
-}
-
+.about-box h3{font-size:24px;margin-bottom:15px}
 .about-box p{
-  color:var(--muted);
-  line-height:2.3;
-  font-size:14px;
+color:var(--muted);line-height:2.3;font-size:14px;
 }
-
 .about-icon{
-  height:220px;
-  border-radius:20px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:radial-gradient(circle,#6933bb44,transparent 70%);
-  font-size:90px;
+height:220px;border-radius:20px;
+display:flex;align-items:center;justify-content:center;
+background:radial-gradient(circle,#6933bb44,transparent 70%);
+font-size:90px;
 }
-
-.skills{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-top:22px;
-}
-
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .skill{
-  padding:8px 15px;
-  background:#9655ff14;
-  border:1px solid #9655ff35;
-  color:#c6a5ff;
-  border-radius:9px;
-  font-size:12px;
+padding:8px 15px;background:#9655ff14;
+border:1px solid #9655ff35;
+color:#c6a5ff;border-radius:9px;font-size:12px;
 }
 
 .projects{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
+display:grid;grid-template-columns:repeat(2,1fr);gap:22px;
 }
-
 .project{
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:19px;
-  overflow:hidden;
-  transition:.35s;
+background:var(--card);border:1px solid var(--border);
+border-radius:19px;overflow:hidden;transition:.35s;
 }
-
 .project:hover{
-  transform:translateY(-7px);
-  border-color:#9655ff77;
+transform:translateY(-7px);border-color:#9655ff77;
 }
-
 .project-cover{
-  height:175px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:linear-gradient(135deg,#20133b,#11111e);
-  font-size:55px;
+height:190px;display:flex;
+align-items:center;justify-content:center;
+background:linear-gradient(135deg,#20133b,#11111e);
+font-size:65px;
 }
-
-.project-content{padding:23px}
-
-.project-content h3{
-  font-size:19px;
-  margin-bottom:9px;
-}
-
+.project-content{padding:25px}
+.project-content h3{font-size:21px;margin-bottom:9px}
 .project-content p{
-  color:var(--muted);
-  font-size:13px;
-  line-height:2;
-  min-height:52px;
+color:var(--muted);font-size:13px;
+line-height:2;min-height:52px;
 }
-
 .project-type{
-  display:inline-block;
-  color:#bd9aff;
-  font-size:11px;
-  margin-bottom:12px;
+display:inline-block;color:#bd9aff;
+font-size:11px;margin-bottom:12px;
 }
-
 .download{
-  display:block;
-  text-align:center;
-  margin-top:20px;
-  padding:12px;
-  border-radius:10px;
-  background:#9655ff17;
-  border:1px solid #9655ff45;
-  color:#c6a5ff;
-  font-size:13px;
-  font-weight:700;
-  transition:.3s;
+display:block;text-align:center;margin-top:20px;
+padding:13px;border-radius:10px;
+background:#9655ff20;border:1px solid #9655ff55;
+color:#c6a5ff;font-size:13px;font-weight:700;
+transition:.3s;
 }
-
-.download:hover{
-  background:var(--purple);
-  color:white;
-}
-
-.empty{
-  border:1px dashed #ffffff25;
-  border-radius:18px;
-  padding:30px;
-  text-align:center;
-  color:var(--muted);
-  font-size:13px;
-  margin-top:25px;
-}
+.download:hover{background:var(--purple);color:white}
 
 .contact{
-  text-align:center;
-  background:linear-gradient(135deg,#171027,#11111d);
-  border:1px solid var(--border);
-  border-radius:24px;
-  padding:55px 20px;
+text-align:center;
+background:linear-gradient(135deg,#171027,#11111d);
+border:1px solid var(--border);
+border-radius:24px;padding:55px 20px;
 }
-
 .contact h2{font-size:28px}
-
 .contact p{
-  color:var(--muted);
-  font-size:14px;
-  margin:12px 0 25px;
+color:var(--muted);font-size:14px;
+margin:12px 0 30px;
 }
+.social-links{
+display:flex;justify-content:center;
+gap:15px;flex-wrap:wrap;
+}
+.social{
+min-width:155px;padding:14px 22px;
+border:1px solid var(--border);
+border-radius:12px;background:#ffffff08;
+font-size:14px;font-weight:700;
+transition:.3s;
+}
+.social:hover{
+transform:translateY(-5px);
+border-color:var(--purple);
+background:#9655ff18;
+}
+.social span{margin-left:7px}
 
 footer{
-  text-align:center;
-  padding:30px 15px;
-  border-top:1px solid var(--border);
-  color:var(--muted);
-  font-size:12px;
+text-align:center;padding:30px 15px;
+border-top:1px solid var(--border);
+color:var(--muted);font-size:12px;
 }
-
 footer span{color:var(--purple)}
 
 .reveal{
-  opacity:0;
-  transform:translateY(25px);
-  transition:.8s ease;
+opacity:0;transform:translateY(25px);
+transition:.8s ease;
 }
-
-.reveal.show{
-  opacity:1;
-  transform:translateY(0);
-}
+.reveal.show{opacity:1;transform:translateY(0)}
 
 @media(max-width:700px){
-  .nav-links{gap:13px;font-size:11px}
-  .logo{font-size:20px}
-  .about-box{grid-template-columns:1fr;padding:25px}
-  .about-icon{height:130px;font-size:65px}
-  .projects{grid-template-columns:1fr}
-  .section{padding:75px 0}
-  .section-title h2{font-size:27px}
+.nav-links{gap:12px;font-size:11px}
+.logo{font-size:20px}
+.about-box{grid-template-columns:1fr;padding:25px}
+.about-icon{height:130px;font-size:65px}
+.projects{grid-template-columns:1fr}
+.section{padding:75px 0}
+.section-title h2{font-size:27px}
 }
-
 @media(max-width:380px){
-  .nav-links{gap:8px;font-size:10px}
+.nav-links{gap:8px;font-size:10px}
 }
 </style>
 </head>
@@ -360,13 +225,13 @@ footer span{color:var(--purple)}
 <header>
 <div class="container">
 <nav>
-  <div class="logo">Abdullah<span>buzz.</span></div>
-  <div class="nav-links">
-    <a href="#home">الرئيسية</a>
-    <a href="#about">من أنا</a>
-    <a href="#projects">أعمالي</a>
-    <a href="#contact">تواصل</a>
-  </div>
+<div class="logo">Abdullah<span>buzz.</span></div>
+<div class="nav-links">
+<a href="#home">الرئيسية</a>
+<a href="#about">من أنا</a>
+<a href="#apps">تطبيقاتي</a>
+<a href="#contact">تواصل</a>
+</div>
 </nav>
 </div>
 </header>
@@ -375,19 +240,19 @@ footer span{color:var(--purple)}
 
 <section class="hero" id="home">
 <div class="hero-content reveal">
-  <div class="tag">✦ الموقع الرسمي للمطور</div>
+<div class="tag">✦ الموقع الرسمي للمطور</div>
 
-  <h1>ABDULLAH<span>BUZZ</span></h1>
+<h1>ABDULLAH<span>BUZZ</span></h1>
 
-  <p>
-    أهلاً بك في عالمي الرقمي.
-    أنا مهتم بعالم البرمجة وصناعة الألعاب
-    والتطبيقات، وأسعى دائماً لتحويل الأفكار
-    إلى مشاريع رقمية مميزة.
-  </p>
+<p>
+أهلاً بك في عالمي الرقمي.
+أنا مهتم بعالم البرمجة وصناعة الألعاب
+والتطبيقات، وأسعى دائماً لتحويل الأفكار
+إلى مشاريع رقمية مميزة.
+</p>
 
-  <a href="#projects" class="btn btn-primary">استكشف أعمالي ←</a>
-  <a href="#about" class="btn btn-outline">تعرف عليّ</a>
+<a href="#apps" class="btn btn-primary">اكتشف تطبيقاتي ←</a>
+<a href="#about" class="btn btn-outline">تعرف عليّ</a>
 </div>
 </section>
 
@@ -395,140 +260,96 @@ footer span{color:var(--purple)}
 <div class="container">
 
 <div class="section-title reveal">
-  <small>ABOUT ME</small>
-  <h2>من أنا؟</h2>
-  <p>تعرف أكثر على صاحب هذا الموقع</p>
+<small>ABOUT ME</small>
+<h2>من أنا؟</h2>
+<p>تعرف أكثر على صاحب هذا الموقع</p>
 </div>
 
 <div class="about-box reveal">
-  <div>
-    <h3>مرحباً، أنا عبدالله 👋</h3>
+<div>
+<h3>مرحباً، أنا عبدالله 👋</h3>
+<p>
+أنا عبدالله، صاحب اسم Abdullahbuzz.
+شغوف بعالم التكنولوجيا والبرمجة،
+وأحب صناعة ألعاب الفيديو وتطوير تطبيقات
+الأندرويد وإنشاء المشاريع الرقمية.
 
-    <p>
-      أنا عبدالله، صاحب اسم Abdullahbuzz.
-      شغوف بعالم التكنولوجيا والبرمجة،
-      وأحب صناعة ألعاب الفيديو وتطوير تطبيقات
-      الأندرويد وإنشاء المشاريع الرقمية.
+أؤمن أن كل مشروع عظيم يبدأ بفكرة صغيرة،
+وأن التعلم والتطوير المستمر هما طريق النجاح.
+</p>
 
-      أؤمن أن كل مشروع عظيم يبدأ بفكرة صغيرة،
-      وأن التعلم والتطوير المستمر هما طريق النجاح.
-    </p>
-
-    <div class="skills">
-      <span class="skill">تطوير التطبيقات</span>
-      <span class="skill">صناعة الألعاب</span>
-      <span class="skill">البرمجة</span>
-      <span class="skill">الإبداع</span>
-    </div>
-  </div>
-
-  <div class="about-icon">💻</div>
+<div class="skills">
+<span class="skill">تطوير التطبيقات</span>
+<span class="skill">صناعة الألعاب</span>
+<span class="skill">البرمجة</span>
+<span class="skill">الإبداع</span>
+</div>
 </div>
 
+<div class="about-icon">💻</div>
+</div>
 </div>
 </section>
 
-<section class="section" id="projects">
+<section class="section" id="apps">
 <div class="container">
 
 <div class="section-title reveal">
-  <small>MY PROJECTS</small>
-  <h2>أعمالي ومشاريعي</h2>
-  <p>اكتشف الألعاب والتطبيقات التي أعمل عليها</p>
+<small>MY APPLICATIONS</small>
+<h2>تطبيقاتي</h2>
+<p>اكتشف تطبيقاتي ومشاريعي الرقمية</p>
 </div>
-
-<h3 style="margin-bottom:22px;font-size:19px">
-  🎮 ألعابي
-</h3>
 
 <div class="projects">
 
-<!-- لعبة 1 -->
 <div class="project reveal">
-  <div class="project-cover">🎮</div>
-  <div class="project-content">
-    <span class="project-type">ANDROID GAME</span>
-    <h3>اسم اللعبة الأولى</h3>
-    <p>اكتب هنا وصفاً قصيراً عن لعبتك ومميزاتها.</p>
-    <a class="download" href="ضع_رابط_تحميل_اللعبة_هنا">
-      ⬇ تحميل اللعبة
-    </a>
-  </div>
+<div class="project-cover">📚</div>
+<div class="project-content">
+<span class="project-type">ANDROID APPLICATION</span>
+<h3>Study Plus 3.0</h3>
+<p>
+تطبيق Study Plus لمساعدة الطلاب على تنظيم
+دراستهم والاستفادة من أدوات تعليمية متعددة
+في مكان واحد.
+</p>
+<a class="download"
+href="https://www.mediafire.com/file/22w3ddrck9n3mtr/Study_Plus_3.0.apk/file"
+target="_blank" rel="noopener noreferrer">
+⬇ تحميل Study Plus
+</a>
+</div>
 </div>
 
-<!-- لعبة 2 -->
-<div class="project reveal">
-  <div class="project-cover">🕹️</div>
-  <div class="project-content">
-    <span class="project-type">ANDROID GAME</span>
-    <h3>اسم اللعبة الثانية</h3>
-    <p>اكتب هنا وصفاً قصيراً عن لعبتك.</p>
-    <a class="download" href="ضع_رابط_تحميل_اللعبة_هنا">
-      ⬇ تحميل اللعبة
-    </a>
-  </div>
-</div>
+<!-- يمكنك إضافة تطبيقات جديدة هنا -->
 
 </div>
-
-<div class="empty">
-  يمكنك إضافة المزيد من الألعاب هنا.
-</div>
-
-<h3 style="margin:65px 0 22px;font-size:19px">
-  📱 تطبيقاتي
-</h3>
-
-<div class="projects">
-
-<!-- تطبيق 1 -->
-<div class="project reveal">
-  <div class="project-cover">📱</div>
-  <div class="project-content">
-    <span class="project-type">ANDROID APPLICATION</span>
-    <h3>اسم التطبيق الأول</h3>
-    <p>اكتب وصف التطبيق هنا وماذا يقدم للمستخدمين.</p>
-    <a class="download" href="ضع_رابط_تحميل_التطبيق_هنا">
-      ⬇ تحميل التطبيق
-    </a>
-  </div>
-</div>
-
-<!-- تطبيق 2 -->
-<div class="project reveal">
-  <div class="project-cover">🚀</div>
-  <div class="project-content">
-    <span class="project-type">ANDROID APPLICATION</span>
-    <h3>اسم التطبيق الثاني</h3>
-    <p>اكتب وصف التطبيق هنا.</p>
-    <a class="download" href="ضع_رابط_تحميل_التطبيق_هنا">
-      ⬇ تحميل التطبيق
-    </a>
-  </div>
-</div>
-
-</div>
-
-<div class="empty">
-  المزيد من التطبيقات والمشاريع قريباً...
-</div>
-
 </div>
 </section>
 
 <section class="section" id="contact">
 <div class="container">
-<div class="contact reveal">
-  <h2>لنتواصل معاً ✨</h2>
-  <p>
-    تابع مشاريعي واكتشف كل جديد في عالمي الرقمي.
-  </p>
 
-  <!-- ضع رابط حسابك هنا -->
-  <a href="ضع_رابط_حسابك_هنا"
-     class="btn btn-primary">
-     حساباتي وروابطي
-  </a>
+<div class="contact reveal">
+<h2>تواصل معي ✨</h2>
+<p>
+تابعني على حساباتي الرسمية واكتشف كل جديد.
+</p>
+
+<div class="social-links">
+
+<a class="social"
+href="https://www.facebook.com/profile.php?id=100089312605623"
+target="_blank" rel="noopener noreferrer">
+<span>🔵</span> Facebook
+</a>
+
+<a class="social"
+href="https://www.instagram.com/3bdullah_buz2?fqnt=MTloeDY5eGplNmVnYw=="
+target="_blank" rel="noopener noreferrer">
+<span>📸</span> Instagram
+</a>
+
+</div>
 </div>
 </div>
 </section>
@@ -536,26 +357,23 @@ footer span{color:var(--purple)}
 </main>
 
 <footer>
-  <p>
-    © 2026 <span>Abdullahbuzz</span> |
-    جميع الحقوق محفوظة
-  </p>
-  <p style="margin-top:8px">
-    Made with passion & creativity.
-  </p>
+<p>© 2026 <span>Abdullahbuzz</span></p>
+<p style="margin-top:8px">
+Made with passion & creativity.
+</p>
 </footer>
 
 <script>
 const observer = new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add('show');
-    }
-  });
+entries.forEach(entry=>{
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
 },{threshold:.12});
 
 document.querySelectorAll('.reveal').forEach(el=>{
-  observer.observe(el);
+observer.observe(el);
 });
 </script>
 
